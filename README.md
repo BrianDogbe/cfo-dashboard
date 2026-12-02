@@ -6,7 +6,12 @@ A finance dashboard for a company's chief financial officer: revenue, expenses, 
 
 ## Screenshots
 
-_Coming soon._
+<img width="1919" height="895" alt="cfo-1-overview-dark" src="https://github.com/user-attachments/assets/e14d808e-e6a4-448b-bb36-977ed054ab7e" />
+<img width="1919" height="898" alt="cfo-2-revenue" src="https://github.com/user-attachments/assets/7f37b3a1-2b60-41dd-aeda-9478a4e2de37" />
+<img width="1918" height="896" alt="cfo-3-budget" src="https://github.com/user-attachments/assets/b32ed276-4ca3-42d5-8dc6-876bc537b04b" />
+<img width="1919" height="893" alt="cfo-4-expenses-dark" src="https://github.com/user-attachments/assets/ae1055d4-1f53-4819-99af-2685d5f698c1" />
+<img width="1919" height="894" alt="cfo-5-analytics" src="https://github.com/user-attachments/assets/1ad33463-ae38-466f-9581-bb8934810903" />
+
 
 ## Features
 
